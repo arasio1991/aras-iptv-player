@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v3.1.13 — adaptive-icon background: the logo's own ground. -->
+    <color name="ic_launcher_background">#0F0C29</color>
+</resources>

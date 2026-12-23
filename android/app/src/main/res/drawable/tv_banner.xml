@@ -1,0 +1,60 @@
+<!-- v3.1.13 — Android TV launcher banner (16:9). Drawn from the
+     real Aras IPTV logo (ribbon play triangle, Aras-IPTV-Logo.svg):
+     the v3.1.12 banner used the old orange-TV mark, small and
+     centred, and the launcher rasterised the small vector soft.
+     The triangle now fills the tile; gradients are the logo's own. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0F0C29"
+        android:pathData="M0,0h320v180H0z" />
+    <group>
+        <clip-path android:pathData="M104.5 7.5 L237.1 78.2 A12.5 12.5 0 0 1 237.2 100.2 L104.6 172.5 A14.8 14.8 0 0 1 82.8 159.6 L82.8 20.6 A14.8 14.8 0 0 1 104.5 7.5 Z" />
+        <path android:pathData="M82.8 -4 L257.6 89.1 C195.2 65.8 138.4 91.3 82.8 77.1 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="82.8"
+                    android:startY="43.7"
+                    android:endX="257.6"
+                    android:endY="43.7">
+                <item android:offset="0" android:color="#B11C5E"/>
+                <item android:offset="0.55" android:color="#D90E5D"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M82.8 77.1 C138.4 91.3 195.2 65.8 257.6 89.1 C200.8 114 144.1 108.4 82.8 116.9 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="82.8"
+                    android:startY="91.3"
+                    android:endX="257.6"
+                    android:endY="91.3">
+                <item android:offset="0" android:color="#F35049"/>
+                <item android:offset="0.6" android:color="#FF2E63"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M82.8 116.9 C144.1 108.4 200.8 114 257.6 89.1 L82.8 184.4 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="82.8"
+                    android:startY="136.7"
+                    android:endX="257.6"
+                    android:endY="136.7">
+                <item android:offset="0" android:color="#FEBE07"/>
+                <item android:offset="0.55" android:color="#FF7D32"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

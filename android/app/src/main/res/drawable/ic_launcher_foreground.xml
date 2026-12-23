@@ -1,0 +1,55 @@
+<!-- v3.1.13 — adaptive-icon foreground from the real logo
+     (Aras-IPTV-Logo.svg). The legacy mipmap PNGs are still the
+     Flutter default icon; on API 26+ this vector wins. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <clip-path android:pathData="M29.8 18 L87.6 48.8 A5.4 5.4 0 0 1 87.7 58.4 L29.8 90 A6.4 6.4 0 0 1 20.3 84.4 L20.3 23.7 A6.4 6.4 0 0 1 29.8 18 Z" />
+        <path android:pathData="M20.3 13 L96.6 53.6 C69.3 43.4 44.6 54.6 20.3 48.4 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="20.3"
+                    android:startY="33.8"
+                    android:endX="96.6"
+                    android:endY="33.8">
+                <item android:offset="0" android:color="#B11C5E"/>
+                <item android:offset="0.55" android:color="#D90E5D"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M20.3 48.4 C44.6 54.6 69.3 43.4 96.6 53.6 C71.8 64.5 47.1 62 20.3 65.7 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="20.3"
+                    android:startY="54.6"
+                    android:endX="96.6"
+                    android:endY="54.6">
+                <item android:offset="0" android:color="#F35049"/>
+                <item android:offset="0.6" android:color="#FF2E63"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M20.3 65.7 C47.1 62 71.8 64.5 96.6 53.6 L20.3 95.2 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="20.3"
+                    android:startY="74.4"
+                    android:endX="96.6"
+                    android:endY="74.4">
+                <item android:offset="0" android:color="#FEBE07"/>
+                <item android:offset="0.55" android:color="#FF7D32"/>
+                <item android:offset="1" android:color="#FF005E"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
